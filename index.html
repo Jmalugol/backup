@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>backup</title>
+<style>
+:root{color-scheme:light dark;--page:#fbfefc;--ink:#12343b;--sky:#c9e8f5;--link:#0a6152}
+@media(prefers-color-scheme:dark){:root{--page:#1b1430;--ink:#f6efff;--sky:#2a1c57;--link:#ffb48e}}
+body{margin:0;background:var(--page);color:var(--ink);font:18px/1.6 "Avenir Next",Avenir,system-ui,sans-serif}
+header{background:var(--sky);padding:40px 0 32px}header div,main{max-width:640px;margin:0 auto;padding:0 20px}
+h1{margin:0;font-size:36px;line-height:1.2}h2{margin:32px 0 8px;font-size:22px}p,ul{margin:0 0 16px}a{color:var(--link)}main{padding-top:24px;padding-bottom:64px}
+</style>
+</head>
+<body>
+<header><div><h1>backup</h1></div></header>
+<main>
+<p><strong>backup</strong> is a small personal program. It keeps an encrypted copy of its owner's own files in the owner's own Google Drive.</p>
+<p>It runs on one computer and has one user, the person who made it. It is not a product, and there is nothing here to sign up for or download.</p>
+<h2>What it does with Google Drive</h2>
+<ul>
+<li>Once a day, it encrypts a copy of the owner's files on the owner's computer, then saves that copy in one Google Drive folder.</li>
+<li>It reads that copy back when the owner wants to restore it or test it.</li>
+<li>It removes its own old copies when they are no longer needed.</li>
+</ul>
+<h2>Why it asks for access</h2>
+<p>It needs permission to save its backup files in Google Drive. It asks only for access to files it created itself, so it cannot see anything else in the Drive.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>
